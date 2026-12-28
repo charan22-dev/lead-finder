@@ -1,0 +1,180 @@
+{
+ "data": {
+  "alexandria": [
+   {
+    "data": {
+     "jobs": [
+      {
+       "company_name": "Maple Freight (made up)",
+       "company_link": "https://maplefreight.example",
+       "job_title_raw": "Senior Data Engineer",
+       "description": "<li>Run our Snowflake warehouse, first set up by an outside partner</li><li>Migrate old reports to the new platform</li>",
+       "requirements_summary": "",
+       "date_posted": "2026-12-26",
+       "application_link": "https://maplefreight.example/jobs/1",
+       "locations": [
+        {
+         "region": "Ohio",
+         "country": "United States"
+        }
+       ],
+       "company_data": {
+        "size_range": {
+         "min": 501,
+         "max": 1000
+        },
+        "industries": [
+         "Logistics"
+        ]
+       }
+      },
+      {
+       "company_name": "Harbor Health (made up)",
+       "company_link": "https://harborhealth.example",
+       "job_title_raw": "Databricks Data Engineer",
+       "description": "<li>Build pipelines in Databricks</li>",
+       "requirements_summary": "",
+       "date_posted": "2026-12-24",
+       "application_link": "https://harborhealth.example/jobs/2",
+       "locations": [
+        {
+         "region": "Ohio",
+         "country": "United States"
+        }
+       ],
+       "company_data": {
+        "size_range": {
+         "min": 1001,
+         "max": 5000
+        },
+        "industries": [
+         "Healthcare"
+        ]
+       }
+      },
+      {
+       "company_name": "Pine Bank (made up)",
+       "company_link": "https://pinebank.example",
+       "job_title_raw": "Data Engineer",
+       "description": "<li>Experience with Snowflake or similar warehouse</li>",
+       "requirements_summary": "",
+       "date_posted": "2026-12-23",
+       "application_link": "https://pinebank.example/jobs/3",
+       "locations": [
+        {
+         "region": "Ohio",
+         "country": "United States"
+        }
+       ],
+       "company_data": {
+        "size_range": {
+         "min": 201,
+         "max": 500
+        },
+        "industries": [
+         "Finance"
+        ]
+       }
+      },
+      {
+       "company_name": "Orbit IT Staffing (made up)",
+       "company_link": "https://orbitit.example",
+       "job_title_raw": "Snowflake Data Architect",
+       "description": "<li>Design Snowflake for our client</li>",
+       "requirements_summary": "",
+       "date_posted": "2026-12-27",
+       "application_link": "https://orbitit.example/jobs/4",
+       "locations": [
+        {
+         "region": "Ohio",
+         "country": "United States"
+        }
+       ],
+       "company_data": {
+        "size_range": {
+         "min": 201,
+         "max": 500
+        },
+        "industries": [
+         "IT Services"
+        ]
+       }
+      },
+      {
+       "company_name": "Eagle Federal (made up)",
+       "company_link": "https://eaglefederal.example",
+       "job_title_raw": "Data Engineer",
+       "description": "<li>Use Databricks daily</li><li>U.S. citizenship required</li>",
+       "requirements_summary": "",
+       "date_posted": "2026-12-22",
+       "application_link": "https://eaglefederal.example/jobs/5",
+       "locations": [
+        {
+         "region": "Ohio",
+         "country": "United States"
+        }
+       ],
+       "company_data": {
+        "size_range": {
+         "min": 501,
+         "max": 1000
+        },
+        "industries": [
+         "Government"
+        ]
+       }
+      },
+      {
+       "company_name": "Lakeside Retail (made up)",
+       "company_link": "https://lakeside.example",
+       "job_title_raw": "Analytics Engineer",
+       "description": "<li>Model star and snowflake schemas in SQL</li>",
+       "requirements_summary": "",
+       "date_posted": "2026-12-25",
+       "application_link": "https://lakeside.example/jobs/6",
+       "locations": [
+        {
+         "region": "Ohio",
+         "country": "United States"
+        }
+       ],
+       "company_data": {
+        "size_range": {
+         "min": 201,
+         "max": 500
+        },
+        "industries": [
+         "Retail"
+        ]
+       }
+      },
+      {
+       "company_name": "Copper Insurance (made up)",
+       "company_link": "https://copper.example",
+       "job_title_raw": "Data Engineer",
+       "description": "<li>Maintain pipelines in Snowflake</li>",
+       "requirements_summary": "",
+       "date_posted": "2026-12-22",
+       "application_link": "https://copper.example/jobs/7",
+       "locations": [
+        {
+         "region": "Ohio",
+         "country": "United States"
+        }
+       ],
+       "company_data": {
+        "size_range": {
+         "min": 1001,
+         "max": 5000
+        },
+        "industries": [
+         "Insurance"
+        ]
+       }
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,7 @@
+/data/
+/company_types.csv
+/link_checks.csv
+__pycache__/
+.pytest_cache/
+.DS_Store
+.venv/
