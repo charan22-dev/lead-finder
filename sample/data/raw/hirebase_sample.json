@@ -5,13 +5,13 @@
     "data": {
      "jobs": [
       {
-       "company_name": "Maple Freight (made up)",
-       "company_link": "https://maplefreight.example",
+       "company_name": "Brindlewood Freight",
+       "company_link": "https://brindlewood.example",
        "job_title_raw": "Senior Data Engineer",
        "description": "<li>Run our Snowflake warehouse, first set up by an outside partner</li><li>Migrate old reports to the new platform</li>",
        "requirements_summary": "",
        "date_posted": "2026-12-26",
-       "application_link": "https://maplefreight.example/jobs/1",
+       "application_link": "https://brindlewood.example/jobs/1",
        "locations": [
         {
          "region": "Ohio",
@@ -29,16 +29,16 @@
        }
       },
       {
-       "company_name": "Harbor Health (made up)",
-       "company_link": "https://harborhealth.example",
+       "company_name": "Quillhaven Health",
+       "company_link": "https://quillhaven.example",
        "job_title_raw": "Databricks Data Engineer",
-       "description": "<li>Build pipelines in Databricks</li>",
+       "description": "<li>Build patient data pipelines in Databricks</li><li>Work with our outside consulting team</li>",
        "requirements_summary": "",
        "date_posted": "2026-12-24",
-       "application_link": "https://harborhealth.example/jobs/2",
+       "application_link": "https://quillhaven.example/jobs/1",
        "locations": [
         {
-         "region": "Ohio",
+         "region": "Texas",
          "country": "United States"
         }
        ],
@@ -53,16 +53,88 @@
        }
       },
       {
-       "company_name": "Pine Bank (made up)",
-       "company_link": "https://pinebank.example",
-       "job_title_raw": "Data Engineer",
-       "description": "<li>Experience with Snowflake or similar warehouse</li>",
+       "company_name": "Tamsinoak Retail",
+       "company_link": "https://tamsinoak.example",
+       "job_title_raw": "Data Architect",
+       "description": "<li>Lead the move from SQL Server to Microsoft Fabric</li><li>We are building a new reporting platform</li>",
        "requirements_summary": "",
        "date_posted": "2026-12-23",
-       "application_link": "https://pinebank.example/jobs/3",
+       "application_link": "https://tamsinoak.example/jobs/1",
        "locations": [
         {
-         "region": "Ohio",
+         "region": "Georgia",
+         "country": "United States"
+        }
+       ],
+       "company_data": {
+        "size_range": {
+         "min": 501,
+         "max": 1000
+        },
+        "industries": [
+         "Retail"
+        ]
+       }
+      },
+      {
+       "company_name": "Ferncastle Insurance",
+       "company_link": "https://ferncastle.example",
+       "job_title_raw": "Lead Data Engineer",
+       "description": "<li>Own the Snowflake warehouse and its dbt models</li>",
+       "requirements_summary": "",
+       "date_posted": "2026-12-22",
+       "application_link": "https://ferncastle.example/jobs/1",
+       "locations": [
+        {
+         "region": "Illinois",
+         "country": "United States"
+        }
+       ],
+       "company_data": {
+        "size_range": {
+         "min": 501,
+         "max": 1000
+        },
+        "industries": [
+         "Insurance"
+        ]
+       }
+      },
+      {
+       "company_name": "Lumenport Energy",
+       "company_link": "https://lumenport.example",
+       "job_title_raw": "Senior Data Engineer",
+       "description": "<li>Modernize sensor pipelines on Databricks</li>",
+       "requirements_summary": "",
+       "date_posted": "2026-12-20",
+       "application_link": "https://lumenport.example/jobs/1",
+       "locations": [
+        {
+         "region": "Colorado",
+         "country": "United States"
+        }
+       ],
+       "company_data": {
+        "size_range": {
+         "min": 1001,
+         "max": 5000
+        },
+        "industries": [
+         "Energy"
+        ]
+       }
+      },
+      {
+       "company_name": "Pepperlane Foods",
+       "company_link": "https://pepperlane.example",
+       "job_title_raw": "Data Engineer",
+       "description": "<li>Load sales data into Snowflake every hour</li>",
+       "requirements_summary": "",
+       "date_posted": "2026-12-22",
+       "application_link": "https://pepperlane.example/jobs/1",
+       "locations": [
+        {
+         "region": "Oregon",
          "country": "United States"
         }
        ],
@@ -72,21 +144,93 @@
          "max": 500
         },
         "industries": [
+         "Food"
+        ]
+       }
+      },
+      {
+       "company_name": "Osterfield Bank",
+       "company_link": "https://osterfield.example",
+       "job_title_raw": "Data Platform Engineer",
+       "description": "<li>Build pipelines in Databricks</li>",
+       "requirements_summary": "",
+       "date_posted": "2026-12-23",
+       "application_link": "https://osterfield.example/jobs/1",
+       "locations": [
+        {
+         "region": "New York",
+         "country": "United States"
+        }
+       ],
+       "company_data": {
+        "size_range": {
+         "min": 1001,
+         "max": 5000
+        },
+        "industries": [
          "Finance"
         ]
        }
       },
       {
-       "company_name": "Orbit IT Staffing (made up)",
-       "company_link": "https://orbitit.example",
+       "company_name": "Marrowbridge Schools",
+       "company_link": "https://marrowbridge.example",
+       "job_title_raw": "Data Engineer",
+       "description": "<li>Experience with Snowflake or a similar warehouse</li>",
+       "requirements_summary": "",
+       "date_posted": "2026-12-23",
+       "application_link": "https://marrowbridge.example/jobs/1",
+       "locations": [
+        {
+         "region": "Virginia",
+         "country": "United States"
+        }
+       ],
+       "company_data": {
+        "size_range": {
+         "min": 201,
+         "max": 500
+        },
+        "industries": [
+         "Education"
+        ]
+       }
+      },
+      {
+       "company_name": "Kestrelby Hotels",
+       "company_link": "https://kestrelby.example",
+       "job_title_raw": "Senior Data Engineer",
+       "description": "<li>Build data pipelines for bookings</li>",
+       "requirements_summary": "",
+       "date_posted": "2026-12-21",
+       "application_link": "https://kestrelby.example/jobs/1",
+       "locations": [
+        {
+         "region": "Florida",
+         "country": "United States"
+        }
+       ],
+       "company_data": {
+        "size_range": {
+         "min": 501,
+         "max": 1000
+        },
+        "industries": [
+         "Travel"
+        ]
+       }
+      },
+      {
+       "company_name": "Orbivant Staffing",
+       "company_link": "https://orbivant.example",
        "job_title_raw": "Snowflake Data Architect",
        "description": "<li>Design Snowflake for our client</li>",
        "requirements_summary": "",
        "date_posted": "2026-12-27",
-       "application_link": "https://orbitit.example/jobs/4",
+       "application_link": "https://orbivant.example/jobs/1",
        "locations": [
         {
-         "region": "Ohio",
+         "region": "New Jersey",
          "country": "United States"
         }
        ],
@@ -101,16 +245,40 @@
        }
       },
       {
-       "company_name": "Eagle Federal (made up)",
-       "company_link": "https://eaglefederal.example",
+       "company_name": "Cloudmarrow Consulting",
+       "company_link": "https://cloudmarrow.example",
+       "job_title_raw": "Databricks Engineer, Data",
+       "description": "<li>Deliver Databricks projects for customers</li>",
+       "requirements_summary": "",
+       "date_posted": "2026-12-26",
+       "application_link": "https://cloudmarrow.example/jobs/1",
+       "locations": [
+        {
+         "region": "Texas",
+         "country": "United States"
+        }
+       ],
+       "company_data": {
+        "size_range": {
+         "min": 501,
+         "max": 1000
+        },
+        "industries": [
+         "IT Services"
+        ]
+       }
+      },
+      {
+       "company_name": "Aldergate Defense",
+       "company_link": "https://aldergate.example",
        "job_title_raw": "Data Engineer",
        "description": "<li>Use Databricks daily</li><li>U.S. citizenship required</li>",
        "requirements_summary": "",
        "date_posted": "2026-12-22",
-       "application_link": "https://eaglefederal.example/jobs/5",
+       "application_link": "https://aldergate.example/jobs/1",
        "locations": [
         {
-         "region": "Ohio",
+         "region": "Virginia",
          "country": "United States"
         }
        ],
@@ -125,16 +293,16 @@
        }
       },
       {
-       "company_name": "Lakeside Retail (made up)",
-       "company_link": "https://lakeside.example",
-       "job_title_raw": "Analytics Engineer",
-       "description": "<li>Model star and snowflake schemas in SQL</li>",
+       "company_name": "Copperwick Mutual",
+       "company_link": "https://copperwick.example",
+       "job_title_raw": "Data Engineer",
+       "description": "<li>Run Snowflake pipelines</li>",
        "requirements_summary": "",
-       "date_posted": "2026-12-25",
-       "application_link": "https://lakeside.example/jobs/6",
+       "date_posted": "2026-12-19",
+       "application_link": "https://copperwick.example/jobs/1",
        "locations": [
         {
-         "region": "Ohio",
+         "region": "Kansas",
          "country": "United States"
         }
        ],
@@ -144,31 +312,31 @@
          "max": 500
         },
         "industries": [
-         "Retail"
+         "Insurance"
         ]
        }
       },
       {
-       "company_name": "Copper Insurance (made up)",
-       "company_link": "https://copper.example",
+       "company_name": "Willowmere Media",
+       "company_link": "https://willowmere.example",
        "job_title_raw": "Data Engineer",
-       "description": "<li>Maintain pipelines in Snowflake</li>",
+       "description": "<li>Model ad data in Snowflake</li><li>NOTICE TO AGENCIES: please do not contact our staff to solicit your services</li>",
        "requirements_summary": "",
-       "date_posted": "2026-12-22",
-       "application_link": "https://copper.example/jobs/7",
+       "date_posted": "2026-12-24",
+       "application_link": "https://willowmere.example/jobs/1",
        "locations": [
         {
-         "region": "Ohio",
+         "region": "California",
          "country": "United States"
         }
        ],
        "company_data": {
         "size_range": {
-         "min": 1001,
-         "max": 5000
+         "min": 201,
+         "max": 500
         },
         "industries": [
-         "Insurance"
+         "Media"
         ]
        }
       }

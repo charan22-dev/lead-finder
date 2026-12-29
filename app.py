@@ -24,7 +24,7 @@ if companies.empty or leads.empty:
 st.title("Lead Finder")
 st.write("US companies hiring for Snowflake, Databricks or Microsoft Fabric, with proof, and a clear list of who not to contact.")
 if not REAL:
-    st.info("Demo mode: every company shown here is made up.")
+    st.info("Demo mode: every company shown here is made up. Any match with a real one is an accident.")
 
 blocked = companies[companies["decision"] == "don't contact"]
 check = companies[companies["decision"] == "check"]
@@ -41,7 +41,8 @@ link = {"proof_link": st.column_config.LinkColumn("Job post", display_text="Open
 with tabs[0]:
     only_ready = st.toggle("Show only leads that are ready", value=False)
     shown = leads[leads["ready"] == "yes"] if only_ready else leads
-    st.dataframe(shown[["score", "company", "job_title", "platforms", "posted_on", "ready", "proof_link"]],
+    table = shown.assign(ready=shown["ready"].where(shown["ready"] == "yes", "not yet"))
+    st.dataframe(table[["score", "company", "job_title", "platforms", "posted_on", "ready", "proof_link"]],
                  hide_index=True, width="stretch", column_config={
                      "score": st.column_config.ProgressColumn("Score", min_value=0, max_value=100, format="%d"),
                      "company": "Company", "job_title": "Job", "platforms": "Tools", "posted_on": "Posted", "ready": "Ready?", **link})

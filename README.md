@@ -2,6 +2,16 @@
 
 Finds US companies that are hiring for Snowflake, Databricks or Microsoft Fabric right now, shows the proof, and says who **not** to contact. Built for Indian data firms that sell to the US.
 
+**Status: demo project.** No email has been sent to anyone. Every company in the pictures and the sample data is made up.
+
+![The leads tab: companies ranked by score, with the reason for each point](docs/leads.png)
+
+<details><summary>See the email review screen</summary>
+
+![The emails tab: why now, the draft email, and approve, reject and never contact buttons](docs/email.png)
+
+</details>
+
 ## Try it
 ```
 python find_jobs.py --sample
@@ -20,22 +30,14 @@ Tested on Python 3.13. For the dashboard: `pip install -r requirements.txt`, the
 | Don't contact | 32 |
 
 ## How accurate is it?
-On 29 Dec we took 20 random companies (from the 35 whose job is not on LinkedIn) and read the full job page.
+On 29 Dec we picked 20 random companies (from the 35 whose job is not on LinkedIn) and read the full job page.
 
 - **15 of the 18 we could check were right.** Two pages were down or gone.
 - All 8 "contact" calls in the sample were right.
 - The 3 mistakes had one cause: our short copy of the job left out the tool's name, so the tool said "don't contact" when it should have said "check". Fixed.
 - Outside the sample, reading every ready lead found 2 more to pull: one page asks agencies not to contact staff, and one may not be an open need.
 
-The person who built the tool did the check, and the fixes have not been tested on a new batch yet.
-
-## Indian firms to pitch
-
-| Our sales list | |
-|---|---|
-| On the list | 53 |
-| Fresh reason, ready to message | 2 |
-| Has a reason, needs a check | 4 |
+Claude, which helped build the tool, read the pages. No person has rechecked them yet, and the fixes have not been tested on a new batch.
 
 ## How it decides
 1. **Don't contact:** IT services firms (they compete with our client), jobs needing US citizens or clearance, dead job pages, and pages that ask sellers to stay away.
@@ -65,6 +67,7 @@ Each ready lead has a reason to write now, a line from the job page in our own w
 ## Known limits
 - Job data comes from Hirebase through Firecrawl. The job text is a shortened version of the real post.
 - 10 of the 22 job pages are unconfirmed because they are LinkedIn links (LinkedIn bans automated access).
+- Built and tested on one week of job posts.
 - The scoring weights are judgement. No reply data has tested them yet.
 - Company size is a range from the data source, not confirmed.
 - Not in this repo: `data/`, `company_types.csv` and `link_checks.csv`, because they name real companies or hold third-party data.

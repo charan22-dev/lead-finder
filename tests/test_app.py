@@ -23,7 +23,7 @@ def test_demo_mode_opens_and_counts_add_up(demo):
     app = start(demo)
     assert "made up" in app.info[0].value
     total, ready, check, blocked = (int(m.value) for m in app.metric)
-    assert total == ready + check + blocked == 7
+    assert total == ready + check + blocked == 14
 
 def test_cannot_approve_until_sender_is_filled_in(demo):
     assert button(start(demo), "Approve").disabled

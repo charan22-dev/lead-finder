@@ -1,15 +1,43 @@
 ﻿website,send_to,why_now,from_the_page,subject,body
-maplefreight.example,Head of Data,"An outside partner set up their Snowflake warehouse, so buying outside help is already normal.",The job runs a Snowflake warehouse that an outside partner set up.,Your Snowflake warehouse,"Hi [first name],
+brindlewood.example,Head of Data,"They are moving old reports to Snowflake now, and an outside partner set the platform up, so buying help is normal for them.","The job runs a Snowflake warehouse that an outside partner set up, and moves old reports onto it.",Moving your old reports to Snowflake,"Hi [first name],
 
-Your Senior Data Engineer opening says an outside partner first set up your Snowflake warehouse.
+Your Senior Data Engineer opening mentions moving old reports onto Snowflake.
 
-If you'd like help extending it while you hire, we do this kind of work. [similar project].
+We could move a first batch of reports while you hire. [similar project].
 
 Would a 15-minute call in the week of 4 January be useful?"
-harborhealth.example,Head of Data Engineering,They opened a Databricks job this week and have nobody in the seat yet.,The job title names Databricks.,Databricks help while you hire,"Hi [first name],
+quillhaven.example,Director of Data Engineering,They already work with an outside consulting team and opened a Databricks job this week.,The hire builds patient data pipelines alongside an outside consulting team.,Databricks help while you hire,"Hi [first name],
 
-I saw your opening for a Databricks Data Engineer.
+I saw your opening for a Databricks Data Engineer working alongside your consulting team.
 
-We could take a defined piece of the backlog while you hire. [similar project].
+We could take a defined set of pipelines while you hire. [similar project].
+
+Would a 15-minute call in the week of 4 January be useful?"
+tamsinoak.example,Head of Data,They are leaving SQL Server for Microsoft Fabric. The start of a move is when extra hands help most.,The architect leads the move from SQL Server to Microsoft Fabric.,Your move to Microsoft Fabric,"Hi [first name],
+
+Your Data Architect opening is about moving from SQL Server to Microsoft Fabric.
+
+We could move one business area first, so your team can check the approach. [similar project].
+
+Would a 15-minute call in the week of 4 January be useful?"
+ferncastle.example,Head of Data,"One new lead will own the whole warehouse, so there is a gap until that person starts.",The lead owns the Snowflake warehouse and its dbt models.,Covering your Snowflake warehouse,"Hi [first name],
+
+Your Lead Data Engineer opening says one person will own the Snowflake warehouse and dbt models.
+
+We could cover fixes and tests until that person starts. [similar project].
+
+Would a 15-minute call in the week of 4 January be useful?"
+lumenport.example,Head of Data Engineering,They are updating sensor pipelines on Databricks now.,The hire will modernize sensor pipelines on Databricks.,Sensor pipelines on Databricks,"Hi [first name],
+
+Your Senior Data Engineer opening is about updating sensor pipelines on Databricks.
+
+We could rebuild one pipeline first, with tests. [similar project].
+
+Would a 15-minute call in the week of 4 January be useful?"
+pepperlane.example,Head of Data,They need sales data loaded every hour and have one engineer to do it.,The hire loads sales data into Snowflake every hour.,Hourly sales data in Snowflake,"Hi [first name],
+
+Your Data Engineer opening is about loading sales data into Snowflake every hour.
+
+We could set that up with alerts for late or missing data. [similar project].
 
 Would a 15-minute call in the week of 4 January be useful?"

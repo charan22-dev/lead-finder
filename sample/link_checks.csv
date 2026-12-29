@@ -1,4 +1,8 @@
-domain,status,checked_on,outside_help,note
-maplefreight.example,open,2026-12-28,yes,Platform was set up by an outside partner
-harborhealth.example,open,2026-12-28,no,
-copper.example,closed,2026-12-28,no,Job page is gone
+domain,status,checked_on,outside_help,note,hand_decision,hand_reason
+brindlewood.example,open,2026-12-28,yes,An outside partner set up the platform,,
+quillhaven.example,open,2026-12-28,yes,Already works with an outside consulting team,,
+tamsinoak.example,open,2026-12-28,no,,,
+ferncastle.example,open,2026-12-28,no,,,
+lumenport.example,open,2026-12-28,no,,,
+pepperlane.example,open,2026-12-28,no,,,
+copperwick.example,closed,2026-12-28,no,,,
