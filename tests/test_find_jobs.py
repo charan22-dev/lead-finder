@@ -43,3 +43,19 @@ def test_two_jobs_become_one_company():
 def test_closed_job_page_is_blocked():
     row = build([job()], {}, today=date(2026, 12, 28), checks={"acme.com": {"status": "closed"}})[0]
     assert row["decision"] == "don't contact"
+
+def test_short_text_without_the_tool_is_a_check_not_a_no():
+    assert one(job(desc="<li>Build pipelines</li>"))["decision"] == "check"
+
+def test_hand_reading_beats_the_rules():
+    hand = {"acme.com": {"status": "open", "hand_decision": "don't contact", "hand_reason": "Asks agencies not to write"}}
+    row = build([job()], {}, today=date(2026, 12, 28), checks=hand)[0]
+    assert (row["decision"], row["reason"]) == ("don't contact", "Asks agencies not to write")
+
+def test_closed_page_beats_hand_reading():
+    hand = {"acme.com": {"status": "closed", "hand_decision": "contact", "hand_reason": "x"}}
+    assert build([job()], {}, today=date(2026, 12, 28), checks=hand)[0]["decision"] == "don't contact"
+
+def test_page_that_refuses_agencies_is_blocked():
+    text = "<li>Use Snowflake</li><li>NOTICE TO AGENCIES: please do not contact our employees to solicit your services</li>"
+    assert one(job(desc=text))["decision"] == "don't contact"

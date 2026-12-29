@@ -26,6 +26,8 @@ OPTIONAL = r"\bor\b|similar|comparable|equivalent|preferred|a plus|nice to have|
 # words that mean new work, not just keeping the lights on
 NEW_WORK = r"migrat|moderni[sz]|next[- ]generation|build[- ]out|from scratch|greenfield|\bbuilding (a|our|the) (new|next|modern)"
 US_ONLY = r"U\.?S\.? citizen|security clearance|public trust|active clearance"
+# the employer asks sellers to stay away
+NO_SELLERS = r"do not contact[^.]{0,120}(solicit|services)|not (seeking|accepting) (agency|vendor|agencies|vendors)"
 
 
 def text_of(job):
@@ -74,10 +76,13 @@ def decide(kind, why, platforms, strength, title, text, age):
         return "don't contact", f"{why}: sells the same service as our client"
     if kind == "government" or re.search(US_ONLY, text, re.I):
         return "don't contact", "Needs US citizens or clearance, so an Indian firm can't do it"
+    if re.search(NO_SELLERS, text, re.I):
+        return "don't contact", "Job page asks agencies not to contact them"
     if age > MAX_AGE_DAYS:
         return "don't contact", f"Job is {age} days old"
     if not platforms:
-        return "don't contact", "No line in the job text we have shows Snowflake, Databricks or Microsoft Fabric in use"
+        # our copy of the job text is shortened, so a missing name is not proof the tool isn't used
+        return "check", "Our short copy of the job doesn't name the tool; open the full post"
     if re.search(WEAK_ROLE, title, re.I) or not re.search(DATA_ROLE, title, re.I):
         return "check", "Names the platform, but it isn't clearly a data engineering job"
     if strength == "weak":
@@ -100,6 +105,8 @@ def build(jobs, types, today=RUN_DATE, checks=None):
         size, place = job["company_data"]["size_range"], (job.get("locations") or [{}])[0]
         link = job["application_link"]
         check = checks.get(domain, {})
+        if check.get("hand_decision"):      # a person read the full page, so that wins
+            decision, reason = check["hand_decision"], check["hand_reason"]
         if check.get("status") == "closed":
             decision, reason = "don't contact", "Job page is gone"
         row = {

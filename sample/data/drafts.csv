@@ -1,0 +1,15 @@
+﻿website,send_to,why_now,from_the_page,subject,body
+maplefreight.example,Head of Data,"An outside partner set up their Snowflake warehouse, so buying outside help is already normal.",The job runs a Snowflake warehouse that an outside partner set up.,Your Snowflake warehouse,"Hi [first name],
+
+Your Senior Data Engineer opening says an outside partner first set up your Snowflake warehouse.
+
+If you'd like help extending it while you hire, we do this kind of work. [similar project].
+
+Would a 15-minute call in the week of 4 January be useful?"
+harborhealth.example,Head of Data Engineering,They opened a Databricks job this week and have nobody in the seat yet.,The job title names Databricks.,Databricks help while you hire,"Hi [first name],
+
+I saw your opening for a Databricks Data Engineer.
+
+We could take a defined piece of the backlog while you hire. [similar project].
+
+Would a 15-minute call in the week of 4 January be useful?"

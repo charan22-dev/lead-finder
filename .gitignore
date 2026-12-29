@@ -5,3 +5,6 @@ __pycache__/
 .pytest_cache/
 .DS_Store
 .venv/
+/sample/data/reviews.csv
+/sample/data/opt_outs.csv
+/sample/data/sender.csv
